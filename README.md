@@ -20,7 +20,7 @@
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TanSuperemacy&layout=compact&langs_count=8&theme=visual_studio_code" width="100%" />
     </td>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=TanSuperemacy&show_icons=true&theme=visual_studio_code&count_private=true" width="90%"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=TanSuperemacy&show_icons=true&theme=visual_studio_code&count_private=true" width="100%"/>
     </td>
   </tr>
 </table>
